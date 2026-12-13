@@ -1,0 +1,1 @@
+{"name":"dark-avatar-vercel","version":"2.0.0","private":true,"type":"module","scripts":{"register":"node scripts/register-commands.js"},"dependencies":{"@supabase/supabase-js":"^2.49.1","discord-interactions":"^4.3.0"}}
